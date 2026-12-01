@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>GlpFlow — Support, Privacy Policy & Terms</title>
-  <meta name="description" content="GlpFlow Support page with Privacy Policy and Terms of Use (EN/ES/PT)." />
-  <meta name="robots" content="index,follow" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GlpFlow · Support · Privacy · Terms</title>
+  <meta name="description" content="GlpFlow Support page with Privacy Policy and Terms of Use (EN/ES/PT).">
+  <meta name="robots" content="index,follow">
 
   <style>
     :root{
@@ -99,7 +99,7 @@
       border-color: rgba(255,255,255,.22);
       color: var(--text);
     }
-    .langbtn[aria-pressed="true"]{
+    .langbtn[aria-current="true"]{
       border-color: rgba(255,255,255,.35);
       color: var(--text);
       background: rgba(255,255,255,.08);
@@ -201,7 +201,20 @@
     /* Language blocks */
     [data-lang]{ display:none; }
     [data-lang].active{ display:block; }
-  </style>
+    .card p, .card li { font-size: 1rem; line-height: 1.62; }
+    .card h3 { font-size: 1.1rem; margin-top: 1.6em; }
+    #privacy p, #terms p { max-width: 78ch; }
+    .pill, .langbtn, .small { font-size: .875rem; }
+    @media (max-width: 560px) {
+      .topbar, .nav { justify-content: flex-start; }
+      .brand { min-width: 0; }
+    }
+
+      .langbtn,.pill {min-height:44px;display:inline-flex;align-items:center}
+      :focus-visible {outline:3px solid #ffd79b;outline-offset:3px}
+      .card{overflow-wrap:anywhere;min-width:0}.topbar,.nav{min-width:0}
+      #privacy,#terms{scroll-margin-top:.75rem}
+    </style>
 </head>
 
 <body>
@@ -211,23 +224,23 @@
         <div class="logo">G</div>
         <div>
           <h1>GlpFlow</h1>
-          <p id="subtitle">Support • Privacy Policy • Terms</p>
+          <p id="subtitle">Support · Privacy · Terms</p>
         </div>
       </div>
 
       <div class="topbar">
-        <div class="nav" aria-label="Navigation">
+        <nav class="nav" aria-label="Navigation">
           <a class="pill" href="#support" data-i18n="nav_support">Support</a>
           <a class="pill" href="#privacy" data-i18n="nav_privacy">Privacy</a>
           <a class="pill" href="#terms" data-i18n="nav_terms">Terms</a>
           <a class="pill" href="#contact" data-i18n="nav_contact">Contact</a>
-        </div>
+        </nav>
 
-        <div class="nav" aria-label="Language">
-          <button class="langbtn" id="btn-en" type="button" aria-pressed="true">EN</button>
-          <button class="langbtn" id="btn-es" type="button" aria-pressed="false">ES</button>
-          <button class="langbtn" id="btn-pt" type="button" aria-pressed="false">PT</button>
-        </div>
+        <nav class="nav" aria-label="Language">
+          <a class="langbtn" id="btn-en" lang="en" aria-label="English" href="?lang=en" aria-current="true">EN</a>
+          <a class="langbtn" id="btn-es" lang="es" aria-label="Español" href="?lang=es" aria-current="false">ES</a>
+          <a class="langbtn" id="btn-pt" lang="pt-BR" aria-label="Português do Brasil" href="?lang=pt" aria-current="false">PT</a>
+        </nav>
       </div>
     </header>
 
@@ -235,7 +248,7 @@
     <div class="grid">
       <section id="support" class="card">
         <!-- EN -->
-        <div data-lang="en" class="active">
+        <div data-lang="en" class="active" lang="en-US">
           <h2>Support</h2>
           <p>If you need help with GlpFlow (subscriptions, restoring purchases, questions about features, or technical issues), contact us:</p>
           <ul>
@@ -243,7 +256,7 @@
           </ul>
 
           <div class="notice">
-            <p style="margin:0;"><strong>Tip:</strong> When emailing, please include your iPhone model, iOS version, and a short description of the issue.</p>
+            <p style="margin:0;"><strong>Tip:</strong> When emailing, please include your iPhone or iPad model, system version, and a short description of the issue.</p>
           </div>
 
           <div class="btnrow">
@@ -258,7 +271,7 @@
         </div>
 
         <!-- ES -->
-        <div data-lang="es">
+        <div data-lang="es" lang="es">
           <h2>Soporte</h2>
           <p>Si necesitas ayuda con GlpFlow (suscripción, restauración de compras, dudas sobre funciones o problemas técnicos), contáctanos:</p>
           <ul>
@@ -266,7 +279,7 @@
           </ul>
 
           <div class="notice">
-            <p style="margin:0;"><strong>Consejo:</strong> Al escribir, incluye el modelo de iPhone, la versión de iOS y una breve descripción del problema.</p>
+            <p style="margin:0;"><strong>Consejo:</strong> Al escribir, incluye el modelo de iPhone o iPad, la versión del sistema y una breve descripción del problema.</p>
           </div>
 
           <div class="btnrow">
@@ -281,7 +294,7 @@
         </div>
 
         <!-- PT -->
-        <div data-lang="pt">
+        <div data-lang="pt" lang="pt-BR">
           <h2>Suporte</h2>
           <p>Se você precisa de ajuda com o GlpFlow (assinatura, restauração de compras, dúvidas sobre recursos ou problemas técnicos), fale com a gente:</p>
           <ul>
@@ -289,7 +302,7 @@
           </ul>
 
           <div class="notice">
-            <p style="margin:0;"><strong>Dica:</strong> ao enviar e-mail, informe o modelo do iPhone, versão do iOS e uma breve descrição do problema.</p>
+            <p style="margin:0;"><strong>Dica:</strong> ao enviar e-mail, informe o modelo do iPhone ou iPad, a versão do sistema e uma breve descrição do problema.</p>
           </div>
 
           <div class="btnrow">
@@ -307,206 +320,122 @@
       <!-- QUICK FACTS -->
       <aside class="card">
         <!-- EN -->
-        <div data-lang="en" class="active">
+        <div data-lang="en" class="active" lang="en-US">
           <h2>Quick info</h2>
           <p><strong>App:</strong> GlpFlow</p>
           <p><strong>Contact:</strong> <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a></p>
-          <p><strong>Data:</strong> stored locally on device (offline-first)</p>
-          <p><strong>Subscriptions:</strong> managed by the App Store</p>
-          <hr />
+          <p><strong>Data:</strong> journal entries are kept on your device. A device backup may include local app data.</p>
+          <p><strong>Subscriptions:</strong> Apple handles payment. RevenueCat verifies purchases and provides subscription analytics.</p>
+          <hr>
           <p class="small">For subscription management (cancel/renew), use your Apple ID settings. Uninstalling the app does not cancel a subscription.</p>
-        </div>
+        <p><a href="https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy">About subscription data at RevenueCat</a></p></div>
 
         <!-- ES -->
-        <div data-lang="es">
+        <div data-lang="es" lang="es">
           <h2>Información rápida</h2>
           <p><strong>App:</strong> GlpFlow</p>
           <p><strong>Contacto:</strong> <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a></p>
-          <p><strong>Datos:</strong> guardados localmente en el dispositivo (offline-first)</p>
-          <p><strong>Suscripciones:</strong> gestionadas por App Store</p>
-          <hr />
+          <p><strong>Datos:</strong> el diario se guarda en tu dispositivo. La copia del dispositivo puede incluir datos locales de la app.</p>
+          <p><strong>Suscripciones:</strong> Apple gestiona el cobro. RevenueCat verifica las compras y facilita el análisis de las suscripciones.</p>
+          <hr>
           <p class="small">Para gestionar la suscripción (cancelar/renovar), usa la configuración de tu Apple ID. Desinstalar la app no cancela la suscripción.</p>
-        </div>
+        <p><a href="https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy">Sobre los datos de suscripciones en RevenueCat</a></p></div>
 
         <!-- PT -->
-        <div data-lang="pt">
+        <div data-lang="pt" lang="pt-BR">
           <h2>Informações rápidas</h2>
           <p><strong>App:</strong> GlpFlow</p>
           <p><strong>Contato:</strong> <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a></p>
-          <p><strong>Dados:</strong> armazenados localmente no dispositivo (offline-first)</p>
-          <p><strong>Assinaturas:</strong> gerenciadas pela App Store</p>
-          <hr />
+          <p><strong>Dados:</strong> o diário fica no aparelho. O backup do dispositivo pode incluir dados locais do app.</p>
+          <p><strong>Assinaturas:</strong> a Apple cuida da cobrança. O RevenueCat verifica as compras e fornece análises de assinaturas.</p>
+          <hr>
           <p class="small">Para gerenciar assinatura (cancelar/renovar), use as configurações do seu Apple ID. Desinstalar o app não cancela a assinatura.</p>
-        </div>
+        <p><a href="https://www.revenuecat.com/docs/platform-resources/apple-platform-resources/apple-app-privacy">Sobre os dados de assinatura no RevenueCat</a></p></div>
       </aside>
     </div>
 
     <!-- PRIVACY POLICY -->
     <section id="privacy" class="card" style="margin-top:14px;">
-      <!-- EN -->
-      <div data-lang="en" class="active">
-        <h2>Privacy Policy — GlpFlow (iOS)</h2>
-        <p><strong>Last updated:</strong> 17/12/2025</p>
-
-        <p>GlpFlow respects your privacy and was built with transparency and full user control over personal data. This Policy explains how information is handled when using the app.</p>
-
-        <h3>1. General Information</h3>
-        <p>GlpFlow is a habits and wellness tracking app that operates offline-first, without account creation, without login, and without external servers for storing personal data.</p>
-
-        <h3>2. Data Collection and Storage</h3>
-        <p>GlpFlow does not collect personal data on servers, does not use cloud storage, and does not transmit information to third parties.</p>
-        <p>All data entered by the user — such as habits, daily logs, wellness-related information, and preferences — is stored exclusively on the user’s device using local storage.</p>
-
-        <h3>2.1 Local Storage Limitations</h3>
-        <p>By using local storage only, the user acknowledges that:</p>
-        <ul>
-          <li>No data is sent to external servers or cloud services;</li>
-          <li>Data is not synced across devices;</li>
-          <li>Data cannot be transferred when switching devices;</li>
-          <li>There is no automatic backup;</li>
-          <li>In case of loss, theft, formatting, or device replacement, data will be permanently lost;</li>
-          <li>Uninstalling the app permanently deletes all locally stored data;</li>
-          <li>Each device works in isolation.</li>
-        </ul>
-        <p>By using GlpFlow, the user agrees to these technical limitations.</p>
-
-        <h3>3. Apple Health Integrations</h3>
-        <p>GlpFlow may integrate with Apple Health only with the user’s explicit authorization. Information accessed or recorded via this integration remains stored locally on the device and is not shared with third parties.</p>
-
-        <h3>4. Information Sharing</h3>
-        <p>GlpFlow does not share personal data with third parties, advertisers, commercial partners, or external services.</p>
-
-        <h3>4.1 No Data Transmission</h3>
-        <p>The app does not transmit, send, or store information in APIs, servers, external services, or cloud infrastructure. All content remains exclusively under the user’s control on the device.</p>
-
-        <h3>5. Subscriptions and Payment Information</h3>
-        <p>GlpFlow may offer Premium features via paid subscriptions. Payments are processed exclusively by the device’s app store, and GlpFlow does not collect or store financial data such as credit card or bank information.</p>
-        <p>We receive only limited subscription status information (active, expired, or canceled), used solely to enable or restrict Premium features.</p>
-
-        <h3>6. Information Security</h3>
-        <p>Because data is stored locally, security also depends on the user’s own measures, such as device passcode, biometrics, and keeping the operating system up to date.</p>
-        <p>The developer does not have access to stored data and cannot recover it in case of loss.</p>
-
-        <h3>7. Data Deletion</h3>
-        <p>The user can delete all locally stored data at any time using the “Delete all data” option available in the app. This action is irreversible and permanently removes all stored information.</p>
-
-        <h3>8. Changes to this Policy</h3>
-        <p>This Policy may be updated periodically. Any relevant change will be informed within the app. Since no data is collected on servers, no external notifications are sent.</p>
-
-        <h3>9. Contact</h3>
-        <p>If you have questions about this Privacy Policy, contact us using the channel listed on the App Store page or email: <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a>.</p>
+      <div data-lang="en" lang="en-US" class="active">
+        <h2>GlpFlow Privacy Policy</h2>
+        <p>This policy explains how Mauricio Ferreira, the developer of GlpFlow and the controller of information processed on his behalf, handles information when you use the app for iPhone and iPad or contact support. For privacy requests, email <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a>. This policy takes effect on publication. The information about purchases, subscriptions and support also applies to version 1.0.2. Features identified as 2.0 require that version.</p>
+        <p class="small"><time datetime="2026-12-01">Updated December 1, 2026</time></p>
+        <h3>If you use version 1.0.2</h3>
+        <p>Your journal stays on your device. When you open the app, GlpFlow may contact RevenueCat to recognize an existing subscription and load the offer, even before you make a purchase. Apple processes the payment.</p>
+        <h3>Your journal</h3>
+        <p>You can use GlpFlow without creating an account. The name you choose for your profile and the entries you make, such as medications, weight, measurements, symptoms and habits, are stored in the app on your device. The developer has no server for accessing your journal. Version 2.0 also stores your routine preferences and the progress photos you choose to add using the camera or photo library. The app keeps its copy of the photo and a thumbnail in its private storage. An original in your photo library remains under the control of Photos and your device settings.</p>
+        <h3>Apple Health and reminders in version 2.0</h3>
+        <p>On devices that support Apple Health, you can use Profile to choose whether to view steps and sleep from Apple Health and grant read access through the system. The readings stay temporarily in memory. GlpFlow does not write to Health, read weight from Health, or add these readings to your stored journal or reports. Weight and sleep entries you make yourself come from your journal. To stop using either type, turn it off in Profile. To revoke permission, change GlpFlow’s access in Health or device Settings. Optional reminders are scheduled on the device, and you can turn them off.</p>
+        <h3>Device backups and reports</h3>
+        <p>GlpFlow does not offer cross-device journal sync or a recovery service. Separately, the system may include local app data in device backups, including iCloud Backup, depending on your settings and how the system handles those files. In version 2.0, journal photos may be included in these backups. You can review GlpFlow’s backup setting on your device. Losing your device, uninstalling the app or deleting app data can result in the loss of entries and photos. Recovery and transfer are not guaranteed.</p>
+        <p>In version 2.0, Pro lets you review the date range and note categories before exporting a PDF or Excel report. Reports are created on the device and may contain personal and health information. You decide whether to share a report and choose its recipient or service in the system share sheet. That destination controls the protection and retention of its copy. Reports are for reading. Version 2.0 does not import or export <code>.glpflow</code> backups.</p>
+        <h3>Purchases and service providers</h3>
+        <p>Apple processes payments through the App Store. We use RevenueCat to validate purchases, detect invalid transactions, unlock or restore Pro, and analyze purchase history in its subscription dashboard. Its SDK generates a pseudonymous user ID even if you do not have a GlpFlow account and associates it with transaction information such as the product, subscription status and renewal. In 2.0, the SDK includes the identifier Apple assigns to the device for apps from the same vendor (IDFV) in requests to RevenueCat when the system makes it available. RevenueCat uses this identifier to validate purchase receipts. Sending it in the request header does not automatically save it as a customer attribute. It may appear in request logs that RevenueCat uses to monitor the service and troubleshoot problems. Those logs have a 60-day retention period. The service also receives technical information such as device model, operating system and app versions, language, currency and storefront, and records first and last contact. Its dashboard may show the transaction country or, when unavailable, the country estimated from the connection’s IP address. RevenueCat says it discards the IP address used for this estimate after determining the country. The app does not send RevenueCat your profile name, email address, journal, photos or Health readings. We do not receive your card or bank details.</p>
+        <p>In version 2.0, GlpFlow may contact RevenueCat when you open the app, before you see a purchase screen and even if you never subscribe. The service can create a profile with this ID, record contacts and technical information, check for existing Pro access and provide the offer for your store. Contact and country records may contribute to usage and conversion metrics. You may ask about this profile even if you only use the free version.</p>
+        <p>We do not sell these records, use them for advertising, or combine purchase history with other services’ data to track people. We require providers processing data on our behalf to give it protection at least equivalent to that described in this policy. Apple explains its own handling of transactions in its <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store privacy notice</a>.</p>
+        <p>For the data we receive, we verify subscriptions to perform our agreement to provide Pro access. We analyze subscriptions in our legitimate interest in understanding renewals and cancellations, subject to your rights. We handle support requests to provide the service and meet applicable legal obligations. You may contact us for information about international transfer safeguards, to object to processing based on legitimate interests, or to request restriction of processing.</p>
+        <h3>Data transfers to the United States</h3>
+        <p>Mauricio Ferreira decides which data GlpFlow uses and handles privacy requests. To provide the subscription service, the app sends the pseudonymous ID, technical details, contact records and, when you make a purchase, the transaction data described above over the internet to RevenueCat, Inc. in the United States. This can happen each time the app contacts the service, including on the free plan, for as long as GlpFlow uses this provider. RevenueCat processes this data on our behalf, encrypts it in transit and says it stores the data in Amazon Web Services data centers in the United States.</p>
+        <p>You can email our privacy contact to ask who receives the data, how long it is kept and which safeguards apply to the transfer. In Brazil you can request the full text of the contractual clauses used, subject to the protection of trade and industrial secrets, and lodge a petition with the Brazilian data protection authority (ANPD).</p>
+        <h3>How long information is kept</h3>
+        <p>Your entries remain for as long as they are in the app’s local storage. Purchase records are used for as long as needed to verify and restore access, analyze subscriptions and meet applicable obligations. How long commercial history and technical records are kept depends on the purpose for which each is processed. You may ask what remains associated with your profile, which retention criteria apply and which copies must be kept. This also applies if you have never made a purchase. Canceling a subscription stops renewal. Apple may need to keep transaction records for tax and recordkeeping purposes, and services may retain backup copies under their own rules. If you email support, we use your reply address and the content you choose to send to handle and follow up on your request. We keep them as long as needed for that purpose and applicable obligations. Please leave out health records, personal photos, passwords and full receipts.</p>
+        <h3>Deletion, rights and contact</h3>
+        <p>In version 2.0, confirm <strong>Delete my data</strong> in Profile to erase your local entries, managed settings and app photos. If the operation fails, the app lets you know and deletion may be incomplete. This action does not cancel your subscription, erase Apple or RevenueCat transactions, or remove shared files, system backups, originals in your photo library or data in Health. Manage those copies and permissions at their respective destinations.</p>
+        <p>To request information, access, correction or deletion, or exercise other rights available under the law that applies to you, email <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a>. To start, tell us whether you use the free plan or have a purchase, and which right you want to exercise. If we need to locate a pseudonymous profile or verify your identity, we will explain the minimum information needed. You may also ask about data sharing and, where the law allows, request portability or a review of a decision to refuse your request. We do not receive your journal, so you control those entries on your device. You may also contact the applicable data protection authority. The current policy will be available on the GlpFlow support page.</p>
       </div>
-
-      <!-- ES -->
-      <div data-lang="es">
-        <h2>Política de Privacidad — GlpFlow (iOS)</h2>
-        <p><strong>Última actualización:</strong> 17/12/2025</p>
-
-        <p>GlpFlow respeta tu privacidad y fue desarrollado con enfoque en transparencia y control total del usuario sobre sus propios datos. Esta Política explica cómo se tratan las informaciones al usar la app.</p>
-
-        <h3>1. Información General</h3>
-        <p>GlpFlow es una app de seguimiento de hábitos y bienestar que funciona con modelo offline-first, sin creación de cuenta, sin login y sin servidores externos para almacenar datos personales.</p>
-
-        <h3>2. Recopilación y Almacenamiento de Datos</h3>
-        <p>GlpFlow no recopila datos personales en servidores, no utiliza nube y no transmite información a terceros.</p>
-        <p>Todos los datos introducidos por el usuario — como hábitos, registros diarios, información de bienestar y preferencias — se almacenan exclusivamente en el dispositivo del usuario mediante almacenamiento local.</p>
-
-        <h3>2.1 Limitaciones del Almacenamiento Local</h3>
-        <p>Al usar solo almacenamiento local, el usuario reconoce que:</p>
-        <ul>
-          <li>No se envía ningún dato a servidores externos o servicios en la nube;</li>
-          <li>Los datos no se sincronizan entre dispositivos;</li>
-          <li>No es posible transferir datos al cambiar de dispositivo;</li>
-          <li>No hay copia de seguridad automática;</li>
-          <li>En caso de pérdida, robo, formateo o cambio de dispositivo, los datos se perderán permanentemente;</li>
-          <li>Al desinstalar la app, todos los datos almacenados localmente se eliminan de forma definitiva;</li>
-          <li>Cada dispositivo funciona de forma aislada.</li>
-        </ul>
-        <p>Al utilizar GlpFlow, el usuario acepta estas limitaciones técnicas.</p>
-
-        <h3>3. Integración con Apple Health</h3>
-        <p>GlpFlow puede integrarse con Apple Health solo mediante autorización explícita del usuario. La información accedida o registrada en esta integración permanece almacenada localmente en el dispositivo y no se comparte con terceros.</p>
-
-        <h3>4. Compartición de Información</h3>
-        <p>GlpFlow no comparte datos personales con terceros, anunciantes, socios comerciales o servicios externos.</p>
-
-        <h3>4.1 Ausencia Total de Transmisión de Datos</h3>
-        <p>La app no transmite, envía ni almacena información en APIs, servidores, servicios externos o infraestructura en la nube. Todo el contenido permanece exclusivamente bajo control del usuario en su dispositivo.</p>
-
-        <h3>5. Suscripciones e Información de Pago</h3>
-        <p>GlpFlow puede ofrecer funciones Premium mediante suscripciones pagas. Los pagos se procesan exclusivamente por la tienda de apps del dispositivo, y GlpFlow no recopila ni almacena datos financieros como tarjeta de crédito o datos bancarios.</p>
-        <p>Recibimos solo información limitada sobre el estado de la suscripción (activa, expirada o cancelada), usada exclusivamente para habilitar o restringir funciones Premium.</p>
-
-        <h3>6. Seguridad de la Información</h3>
-        <p>Como los datos se almacenan localmente, la seguridad depende también de medidas adoptadas por el usuario, como contraseña, biometría y actualización del sistema operativo.</p>
-        <p>El desarrollador no tiene acceso a los datos almacenados y no puede recuperarlos en caso de pérdida.</p>
-
-        <h3>7. Eliminación de Datos</h3>
-        <p>El usuario puede eliminar todos los datos almacenados localmente en cualquier momento mediante la opción “Eliminar todos los datos” disponible en la app. Esta acción es irreversible.</p>
-
-        <h3>8. Cambios en esta Política</h3>
-        <p>Esta Política puede actualizarse periódicamente. Cualquier cambio relevante se informará dentro de la app. Como no hay recopilación de datos en servidores, no se envían notificaciones externas.</p>
-
-        <h3>9. Contacto</h3>
-        <p>Si tienes dudas sobre esta Política de Privacidad, contáctanos por el canal indicado en la página de la App Store o por email: <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a>.</p>
+      <div data-lang="es" lang="es">
+        <h2>Política de privacidad de GlpFlow</h2>
+        <p>Esta política explica cómo Mauricio Ferreira, desarrollador de GlpFlow y responsable de los datos tratados por su cuenta, trata la información cuando usas la app para iPhone y iPad o te pones en contacto con soporte. Para cuestiones de privacidad, escribe a <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a>. Esta política entra en vigor al publicarse. La información sobre compras, suscripciones y soporte también se aplica a la versión 1.0.2. Las funciones identificadas como 2.0 requieren esa versión.</p>
+        <p class="small"><time datetime="2026-12-01">Actualizada el 1 de diciembre de 2026</time></p>
+        <h3>Si usas la versión 1.0.2</h3>
+        <p>Tu diario se guarda en tu dispositivo. Al abrir la app, GlpFlow puede consultar a RevenueCat para reconocer una suscripción existente y cargar la oferta, incluso antes de una compra. Apple procesa el pago.</p>
+        <h3>Tu diario</h3>
+        <p>Puedes usar GlpFlow sin crear una cuenta. El nombre que elijas para tu perfil y los datos que anotes, como medicación, peso, medidas, síntomas y hábitos, se guardan en la app en tu dispositivo. El desarrollador no tiene un servidor desde el que pueda consultar tu diario. La versión 2.0 también guarda tus preferencias de rutina y las fotos de evolución que elijas añadir con la cámara o desde la fototeca. La app conserva su copia de la foto y una miniatura en su almacenamiento privado. El original que ya estaba en la fototeca sigue bajo el control de Fotos y de los ajustes del dispositivo.</p>
+        <h3>Salud de Apple y recordatorios en la versión 2.0</h3>
+        <p>En los dispositivos compatibles con Salud de Apple, eliges en Perfil si quieres consultar los pasos y el sueño de Salud de Apple y das permiso de lectura en el sistema. Las lecturas permanecen temporalmente en la memoria. GlpFlow no escribe en Salud, no lee el peso de Salud ni añade esas lecturas a los registros guardados o a los informes. El peso y el sueño que anotas manualmente proceden de tu diario. Para dejar de usar cualquiera de los dos tipos de datos, desactívalo en Perfil. Para revocar el permiso, cambia el acceso de GlpFlow en Salud o en los ajustes del dispositivo. Los recordatorios opcionales se programan en el dispositivo y puedes desactivarlos.</p>
+        <h3>Copias del dispositivo e informes</h3>
+        <p>GlpFlow no ofrece sincronización del diario entre dispositivos ni un servicio de recuperación. Por separado, el sistema puede incluir datos locales de la app en las copias del dispositivo, también en iCloud, según tus ajustes y los mecanismos del sistema. En la versión 2.0, esas copias pueden incluir las fotos del diario. Puedes revisar la opción de GlpFlow en los ajustes de copia de seguridad del dispositivo. Si pierdes el dispositivo, desinstalas la app o borras sus datos, podrías perder los registros y las fotos. La recuperación y la transferencia no están garantizadas.</p>
+        <p>En la versión 2.0, Pro permite revisar el período y las categorías de notas antes de exportar un informe en PDF o Excel. El archivo se genera en el dispositivo y puede contener información personal y de salud. Tú decides si quieres compartirlo y eliges el destinatario o servicio en el menú de compartir del sistema. Ese destino controla la protección y la conservación de su copia. Los informes sirven para su lectura. La versión 2.0 no importa ni exporta copias de seguridad <code>.glpflow</code>.</p>
+        <h3>Compras y proveedores de servicios</h3>
+        <p>Apple procesa los pagos a través del App Store. Usamos RevenueCat para validar compras, detectar transacciones no válidas, activar o restaurar Pro y analizar el historial de compras en su panel de suscripciones. Su SDK genera un identificador de usuario seudónimo incluso si no tienes una cuenta de GlpFlow y lo asocia con información de la transacción, como el producto, el estado de la suscripción y la renovación. En la versión 2.0, el SDK incluye en las solicitudes a RevenueCat el identificador que Apple asigna al dispositivo para las apps del mismo proveedor (IDFV), cuando el sistema lo facilita. RevenueCat utiliza este identificador para validar los comprobantes de compra. Su envío en la cabecera de la solicitud no lo guarda automáticamente como atributo del cliente. Puede aparecer en los registros técnicos que RevenueCat utiliza para supervisar el servicio e investigar fallos. Estos registros tienen un plazo de conservación de 60 días. El servicio también recibe información técnica, como el modelo del dispositivo, las versiones del sistema y de la app, el idioma, la moneda y la tienda, y registra el primer y el último contacto. El panel puede mostrar el país de la transacción o, en su defecto, el país estimado a partir de la IP de la conexión. RevenueCat indica que descarta la IP utilizada para esta estimación una vez determinado el país. La app no envía a RevenueCat tu nombre de perfil, correo, diario, fotos ni lecturas de Salud. No recibimos los datos de tu tarjeta ni de tu cuenta bancaria.</p>
+        <p>En la versión 2.0, GlpFlow puede contactar con RevenueCat al abrir la app, antes de que veas la pantalla de compra y aunque nunca te suscribas. El servicio puede crear un perfil con ese identificador, registrar contactos y contexto técnico, comprobar si ya tienes acceso Pro y mostrar la oferta de tu tienda. Los registros de contacto y país pueden contribuir a los indicadores de uso y conversión. Puedes preguntar por ese perfil aunque solo uses la versión gratuita.</p>
+        <p>No vendemos estos registros, no los usamos para publicidad ni cruzamos el historial de compras con datos de otros servicios para rastrear a personas. Exigimos a los proveedores que tratan datos por nuestra cuenta un nivel de protección al menos equivalente al descrito en esta política. Apple explica su propio tratamiento de las transacciones en su <a href="https://www.apple.com/legal/privacy/data/en/app-store/">aviso de privacidad del App Store</a>.</p>
+        <p>Respecto de los datos que recibimos, verificamos las suscripciones para cumplir el contrato de acceso a Pro. Analizamos las suscripciones por nuestro interés legítimo en comprender las renovaciones y cancelaciones, respetando tus derechos. Atendemos las solicitudes de soporte para prestar el servicio y cumplimos las obligaciones legales aplicables. Puedes escribir al canal de privacidad para conocer las salvaguardas de las transferencias internacionales, oponerte al tratamiento basado en intereses legítimos o solicitar su limitación.</p>
+        <h3>Transferencias de datos a Estados Unidos</h3>
+        <p>Mauricio Ferreira decide qué datos utiliza GlpFlow y atiende las solicitudes de privacidad. Para prestar el servicio de suscripciones, la app envía por internet a RevenueCat, Inc., en Estados Unidos, el identificador seudónimo, el contexto técnico, los registros de contacto y, si hay una compra, los datos de la transacción descritos anteriormente. Esto puede ocurrir cada vez que la app consulta el servicio, incluso con el plan gratuito, mientras GlpFlow utilice este proveedor. RevenueCat trata estos datos por nuestra cuenta, los cifra durante la transmisión e indica que los almacena en centros de datos de Amazon Web Services en Estados Unidos.</p>
+        <p>Puedes escribir al canal de privacidad para saber quién recibe los datos, cuánto tiempo se conservan y qué garantías se aplican a la transferencia. En Brasil puedes solicitar el texto íntegro de las cláusulas contractuales utilizadas, respetando los secretos comerciales e industriales, y presentar una petición ante la autoridad brasileña de protección de datos (ANPD).</p>
+        <h3>Cuánto tiempo se conserva la información</h3>
+        <p>Tus registros permanecen mientras estén en el almacenamiento local de la app. Los datos de compra se utilizan durante el tiempo necesario para verificar y restaurar el acceso, analizar las suscripciones y cumplir las obligaciones aplicables. La conservación del historial comercial y de los registros técnicos depende de la finalidad de cada tratamiento. Puedes preguntar qué datos siguen asociados a tu perfil, qué criterios de conservación se aplican y qué copias deben mantenerse. Esto también se aplica aunque nunca hayas comprado. Cancelar una suscripción detiene la renovación. Apple puede tener que conservar transacciones por motivos fiscales y de registro, y los servicios pueden mantener copias de seguridad según sus propias reglas. Si escribes a soporte, usamos la dirección de respuesta y el contenido que elijas enviar para atender tu solicitud y darle seguimiento, durante el tiempo necesario para ello y para cumplir las obligaciones aplicables. Evita enviar datos de salud, fotos personales, contraseñas o recibos completos.</p>
+        <h3>Eliminación, derechos y contacto</h3>
+        <p>En la versión 2.0, confirma <strong>Eliminar mis datos</strong> en Perfil para borrar los registros, las preferencias gestionadas y las fotos locales de la app. Si la operación falla, la app te avisa y los datos podrían quedar parcialmente eliminados. Esta acción no cancela la suscripción, no borra transacciones en Apple ni RevenueCat ni elimina archivos compartidos, copias del sistema, originales de la fototeca o datos en Salud. Gestiona esas copias y permisos en sus respectivos destinos.</p>
+        <p>Para solicitar información, acceso, rectificación o eliminación, o ejercer otros derechos que te reconozca la legislación aplicable, escribe a <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a>. Para empezar, indícanos si usas el plan gratuito o tienes una compra y qué derecho deseas ejercer. Si necesitamos localizar un perfil seudónimo o verificar tu identidad, te explicaremos qué información mínima necesitamos. También puedes preguntar por la comunicación de tus datos y, cuando la ley lo permita, solicitar la portabilidad o la revisión de la denegación de una solicitud. Como no recibimos tu diario, mantienes el control de los registros en tu dispositivo. También puedes acudir a la autoridad de protección de datos competente. La política vigente estará disponible en la página de soporte de GlpFlow.</p>
       </div>
-
-      <!-- PT -->
-      <div data-lang="pt">
-        <h2>POLÍTICA DE PRIVACIDADE – GlpFlow (iOS)</h2>
-        <p><strong>Última atualização:</strong> 17/12/2025</p>
-
-        <p>O GlpFlow respeita a sua privacidade e foi desenvolvido com foco em transparência e controle total do usuário sobre seus próprios dados. Esta Política explica como as informações são tratadas ao utilizar o aplicativo.</p>
-
-        <h3>1. Informações Gerais</h3>
-        <p>O GlpFlow é um aplicativo de acompanhamento de hábitos e bem-estar que funciona no modelo offline-first, sem criação de contas, sem login e sem uso de servidores externos para armazenamento de dados pessoais.</p>
-
-        <h3>2. Coleta e Armazenamento de Dados</h3>
-        <p>O GlpFlow não coleta dados pessoais em servidores, não utiliza nuvem e não transmite informações para terceiros.</p>
-        <p>Todos os dados inseridos pelo usuário — como hábitos, registros diários, informações de saúde e preferências — são armazenados exclusivamente no dispositivo do usuário, por meio de armazenamento local.</p>
-
-        <h3>2.1 Limitações do Armazenamento Local</h3>
-        <p>Por utilizar apenas armazenamento local, o usuário reconhece que:</p>
-        <ul>
-          <li>Nenhum dado é enviado para servidores externos ou serviços em nuvem;</li>
-          <li>Os dados não são sincronizados entre dispositivos;</li>
-          <li>Não é possível transferir dados ao trocar de aparelho;</li>
-          <li>Não há backup automático;</li>
-          <li>Em caso de perda, roubo, formatação ou troca do dispositivo, os dados serão permanentemente perdidos;</li>
-          <li>Ao desinstalar o aplicativo, todos os dados armazenados localmente são apagados de forma definitiva;</li>
-          <li>Cada dispositivo funciona de forma isolada.</li>
-        </ul>
-        <p>Ao utilizar o GlpFlow, o usuário concorda com essas limitações técnicas.</p>
-
-        <h3>3. Integrações com Apple Health</h3>
-        <p>O GlpFlow pode integrar-se ao Apple Health apenas mediante autorização explícita do usuário.
-        As informações acessadas ou registradas nessa integração permanecem armazenadas localmente no dispositivo e não são compartilhadas com terceiros.</p>
-
-        <h3>4. Compartilhamento de Informações</h3>
-        <p>O GlpFlow não compartilha dados pessoais com terceiros, anunciantes, parceiros comerciais ou serviços externos.</p>
-
-        <h3>4.1 Ausência Total de Transmissão de Dados</h3>
-        <p>O aplicativo não transmite, envia ou armazena informações em APIs, servidores, serviços externos ou infraestrutura em nuvem. Todo o conteúdo permanece exclusivamente sob controle do usuário no próprio dispositivo.</p>
-
-        <h3>5. Assinaturas e Informações de Pagamento</h3>
-        <p>O GlpFlow pode oferecer recursos Premium por meio de assinaturas pagas.
-        Os pagamentos são processados exclusivamente pela loja de aplicativos do dispositivo, e o GlpFlow não coleta nem armazena dados financeiros, como informações de cartão de crédito ou dados bancários.</p>
-
-        <p>Recebemos apenas informações limitadas sobre o status da assinatura (ativa, expirada ou cancelada), usadas exclusivamente para liberar ou restringir funcionalidades Premium.</p>
-
-        <h3>6. Segurança das Informações</h3>
-        <p>Como os dados permanecem armazenados localmente, a segurança das informações depende também das medidas adotadas pelo próprio usuário, como uso de senha, biometria e atualização do sistema operacional.</p>
-        <p>O desenvolvedor não tem acesso aos dados armazenados e não pode recuperá-los em caso de perda.</p>
-
-        <h3>7. Exclusão de Dados</h3>
-        <p>O usuário pode excluir todos os dados armazenados localmente a qualquer momento por meio da opção “Excluir todos os dados” disponível no aplicativo.
-        Essa ação é irreversível e apaga permanentemente todas as informações armazenadas.</p>
-
-        <h3>8. Alterações nesta Política</h3>
-        <p>Esta Política pode ser atualizada periodicamente. Qualquer alteração relevante será informada dentro do próprio aplicativo. Como não há coleta de dados em servidores, não são enviadas notificações externas.</p>
-
-        <h3>9. Contato</h3>
-        <p>Em caso de dúvidas sobre esta Política de Privacidade, o usuário pode entrar em contato pelo canal informado na página do aplicativo na App Store ou pelo e-mail: <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a>.</p>
+      <div data-lang="pt" lang="pt-BR">
+        <h2>Política de Privacidade do GlpFlow</h2>
+        <p>Esta política explica como Mauricio Ferreira, desenvolvedor do GlpFlow e controlador dos dados tratados por sua conta, trata informações quando você usa o app para iPhone e iPad ou procura o suporte. O canal de privacidade é <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a>. A política entra em vigor quando publicada. As informações sobre compras, assinatura e suporte também se aplicam à versão 1.0.2. As funções identificadas como 2.0 dependem dessa versão.</p>
+        <p class="small"><time datetime="2026-12-01">Atualizada em 1º de dezembro de 2026</time></p>
+        <h3>Se você usa a versão 1.0.2</h3>
+        <p>Seu diário fica no aparelho. Ao abrir o app, o GlpFlow pode consultar o RevenueCat para reconhecer uma assinatura existente e carregar a oferta, mesmo antes de uma compra. A Apple processa o pagamento.</p>
+        <h3>Seu diário</h3>
+        <p>Você pode usar o GlpFlow sem criar uma conta. O nome que você escolher para o perfil e os registros que inserir, como medicação, peso, medidas, sintomas e hábitos, ficam no armazenamento do app no aparelho. O desenvolvedor não tem um servidor para consultar esses históricos. Na versão 2.0, o app também guarda suas preferências de rotina e as fotos de evolução que você escolhe adicionar pela câmera ou pela biblioteca. A versão local da foto e sua miniatura permanecem na área privada do app. Uma foto que já estava na biblioteca continua sob o controle do app Fotos e dos ajustes do dispositivo.</p>
+        <h3>Apple Saúde e lembretes na versão 2.0</h3>
+        <p>Em dispositivos compatíveis com o Apple Saúde, você escolhe no Perfil se quer consultar passos e sono do Apple Saúde e autoriza a leitura pelo sistema. Os valores lidos ficam temporariamente na memória. O GlpFlow não grava no Saúde, não lê peso do Saúde e não inclui essas leituras no diário persistente ou nos relatórios. O peso e o sono que você registra manualmente têm origem no seu diário. Para interromper o uso, desative cada opção no Perfil. Para revogar a permissão, altere o acesso do GlpFlow no Saúde ou nos Ajustes do dispositivo. Os lembretes opcionais são agendados no aparelho e você pode desativá-los.</p>
+        <h3>Cópias do dispositivo e relatórios</h3>
+        <p>O GlpFlow não oferece sincronização do diário entre aparelhos nem um serviço de recuperação. Separadamente, o sistema pode incluir dados locais no backup do aparelho, inclusive no iCloud, conforme seus ajustes e os mecanismos do sistema. Na versão 2.0, fotos do diário podem participar desse backup. Revise a opção do GlpFlow nos ajustes de backup do dispositivo. A perda do aparelho, a desinstalação ou a exclusão dos dados pode causar perda dos registros e fotos. A recuperação e a transferência não são garantidas.</p>
+        <p>Na versão 2.0, você pode revisar o período e as categorias de notas antes de exportar, com o Pro, um relatório em PDF ou Excel. O relatório é gerado no aparelho e pode conter informações pessoais e de saúde. Você decide se quer enviá-lo e escolhe o destinatário ou serviço na folha de compartilhamento do sistema. O destino passa a controlar a proteção e a retenção dessa cópia. Esses relatórios servem para leitura. A versão 2.0 não oferece importação ou exportação de backups <code>.glpflow</code>.</p>
+        <h3>Compras e seus prestadores de serviço</h3>
+        <p>A Apple processa o pagamento na App Store. Usamos o RevenueCat para validar compras, detectar transações inválidas, liberar ou restaurar o Pro e analisar o histórico de compras em seu painel de assinaturas. O SDK gera um identificador de usuário pseudônimo, mesmo sem conta GlpFlow, e o associa às informações de transação, como produto, situação da assinatura e renovação. Na 2.0, o SDK inclui nas solicitações ao RevenueCat o identificador que a Apple atribui ao aparelho para apps do mesmo fornecedor (IDFV), quando o sistema o disponibiliza. O RevenueCat usa esse identificador para validar comprovantes de compra. O envio pelo cabeçalho da solicitação não o salva automaticamente como atributo do cliente. Ele pode constar nos registros técnicos que o RevenueCat usa para monitorar o serviço e investigar falhas. Esses registros têm prazo de retenção de 60 dias. O serviço também recebe contexto técnico, como modelo do aparelho, versões do sistema e do app, idioma, moeda e loja, e registra o primeiro e o último contato. O painel pode usar o país da transação ou, na ausência dele, o país estimado pelo IP da conexão. O RevenueCat informa que descarta o IP usado para essa estimativa depois de obter o país. O app não envia ao RevenueCat seu nome de perfil, e-mail, diário, fotos ou leituras do Saúde. Não recebemos seu cartão ou seus dados bancários.</p>
+        <p>Na versão 2.0, o GlpFlow pode consultar o RevenueCat ao abrir o app, antes de você abrir a tela de compra e mesmo que nunca assine. O serviço pode criar um perfil com esse identificador, registrar contatos e contexto técnico, verificar se há um direito Pro existente e fornecer a oferta da loja. Os registros de contato e país podem alimentar indicadores de uso e conversão. Você pode pedir informações sobre esse perfil mesmo usando apenas a versão gratuita.</p>
+        <p>Não vendemos esses registros, não os usamos para publicidade e não cruzamos o histórico de compras com dados de outros serviços para rastrear pessoas. Exigimos dos prestadores que tratam dados por nossa conta proteção ao menos equivalente à descrita nesta política. A Apple explica seu próprio tratamento das transações na <a href="https://www.apple.com/legal/privacy/data/en/app-store/">política da App Store</a>.</p>
+        <p>Para os dados que recebemos, a verificação da assinatura atende ao contrato de acesso ao Pro. Usamos análises de assinaturas por nosso interesse legítimo em compreender renovações e cancelamentos, com respeito aos seus direitos. Atendemos pedidos de suporte para prestar o serviço e cumprimos as obrigações legais aplicáveis. Você pode pedir informações sobre as salvaguardas de transferências internacionais, opor-se ao tratamento baseado em interesse legítimo ou solicitar sua limitação pelo canal de privacidade.</p>
+        <h3>Transferência de dados para os Estados Unidos</h3>
+        <p>Mauricio Ferreira determina quais dados o GlpFlow usa e atende aos pedidos de privacidade. Para prestar o serviço de assinaturas, o app envia pela internet ao RevenueCat, Inc., nos Estados Unidos, o identificador pseudônimo, o contexto técnico, os registros de contato e, quando há compra, os dados da transação descritos acima. Isso pode acontecer sempre que o app consulta o serviço, inclusive no plano gratuito, enquanto o GlpFlow usar esse fornecedor. O RevenueCat trata esses dados por nossa conta, protege a transmissão com criptografia e informa que armazena os dados em centros da Amazon Web Services nos Estados Unidos.</p>
+        <p>Você pode escrever para o canal de privacidade para saber quem recebe os dados, por quanto tempo são conservados e quais salvaguardas se aplicam à transferência. No Brasil, você pode solicitar a íntegra das cláusulas contratuais utilizadas, observados os segredos comercial e industrial, e apresentar petição à Agência Nacional de Proteção de Dados (ANPD).</p>
+        <h3>Por quanto tempo os dados ficam disponíveis</h3>
+        <p>Os registros locais permanecem enquanto estiverem no armazenamento do app. Os dados de compra são utilizados pelo tempo necessário para verificar e restaurar direitos de acesso, analisar assinaturas e cumprir obrigações aplicáveis. A retenção do histórico comercial e dos registros técnicos depende da finalidade de cada tratamento. Você pode pedir informações sobre o que ainda está associado ao seu perfil, os critérios de retenção e as cópias sujeitas a obrigações de conservação. Isso também vale se você nunca comprou. Cancelar uma assinatura interrompe sua renovação. A Apple pode precisar conservar transações por motivos fiscais e de registro, e os serviços podem manter cópias de segurança conforme suas regras. Se você escrever ao suporte, usaremos seu endereço de resposta e o conteúdo que escolher enviar para atender e acompanhar o pedido, pelo tempo necessário para esse atendimento e as obrigações aplicáveis. Não inclua dados de saúde, fotos pessoais, senhas ou recibos integrais.</p>
+        <h3>Exclusão, direitos e contato</h3>
+        <p>Na versão 2.0, confirme <strong>Excluir meus dados</strong> no Perfil para apagar os registros, preferências gerenciadas e fotos locais. Se a operação falhar, o app avisa e a exclusão pode ficar incompleta. A ação não cancela a assinatura, não apaga transações na Apple ou no RevenueCat e não remove arquivos compartilhados, backups do sistema, originais na biblioteca ou dados no Saúde. Gerencie essas cópias e permissões em seus respectivos destinos.</p>
+        <p>Para pedir informações, acesso, correção, eliminação ou exercer outros direitos previstos na lei que se aplica a você, escreva para <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a>. Para começar, basta indicar se usa o plano gratuito ou se tem uma compra e qual direito deseja exercer. Se precisarmos localizar um perfil pseudônimo ou confirmar sua identidade, explicaremos quais informações mínimas são necessárias. Você também pode pedir informações sobre compartilhamento e, quando a lei permitir, portabilidade e revisão da recusa de um pedido. Como não recebemos seu diário, o controle dos registros locais permanece com você. Também é possível recorrer à autoridade de proteção de dados competente. A versão atualizada desta política estará disponível na página de suporte do GlpFlow.</p>
       </div>
     </section>
 
@@ -515,7 +444,7 @@
       <!-- EN -->
       <div data-lang="en" class="active">
         <h2>Terms of Use — GlpFlow (iOS)</h2>
-        <p><strong>Last updated:</strong> 17/12/2025</p>
+        <p><strong>Last updated:</strong> 2026-12-01</p>
 
         <p>By using GlpFlow, you agree to the terms and conditions described below.</p>
 
@@ -545,10 +474,8 @@
         <p>Refund requests must be made directly through the app store where the purchase was made, according to the platform’s policies. The developer does not have access to the billing system and cannot process refunds.</p>
 
         <h3>6. Technical Limitations</h3>
-        <p>The user acknowledges that GlpFlow operates exclusively with local storage. Therefore:</p>
+        <p>Journal entries stay on your device. Depending on your settings, the system may include them in a device backup. Recovery after uninstalling the app or changing devices depends on that backup.</p>
         <ul>
-          <li>No cloud backup is available;</li>
-          <li>Data cannot be recovered after uninstalling or changing devices;</li>
           <li>Each device stores independent data;</li>
           <li>The developer is not responsible for data loss caused by device failures, uninstallations, physical damage, or external events.</li>
         </ul>
@@ -569,7 +496,7 @@
       <!-- ES -->
       <div data-lang="es">
         <h2>Términos de Uso — GlpFlow (iOS)</h2>
-        <p><strong>Última actualización:</strong> 17/12/2025</p>
+        <p><strong>Última actualización:</strong> 2026-12-01</p>
 
         <p>Al usar GlpFlow, aceptas los términos y condiciones descritos a continuación.</p>
 
@@ -599,10 +526,8 @@
         <p>Las solicitudes de reembolso deben realizarse directamente en la tienda donde se hizo la compra, según las políticas de la plataforma. El desarrollador no tiene acceso al sistema de cobros y no puede procesar reembolsos.</p>
 
         <h3>6. Limitaciones Técnicas</h3>
-        <p>El usuario reconoce que GlpFlow opera exclusivamente con almacenamiento local. Por lo tanto:</p>
+        <p>Los registros del diario se guardan en el dispositivo. Según tus ajustes, el sistema puede incluirlos en la copia de seguridad del dispositivo. La recuperación tras desinstalar la app o cambiar de dispositivo depende de esa copia.</p>
         <ul>
-          <li>No hay copia de seguridad en la nube;</li>
-          <li>No es posible recuperar datos tras desinstalar o cambiar de dispositivo;</li>
           <li>Cada dispositivo mantiene datos independientes;</li>
           <li>El desarrollador no se responsabiliza por pérdida de datos por fallos del dispositivo, desinstalación, daños físicos o eventos externos.</li>
         </ul>
@@ -623,7 +548,7 @@
       <!-- PT -->
       <div data-lang="pt">
         <h2>TERMOS DE USO – GlpFlow (iOS)</h2>
-        <p><strong>Última atualização:</strong> 17/12/2025</p>
+        <p><strong>Última atualização:</strong> 2026-12-01</p>
 
         <p>Ao utilizar o GlpFlow, você concorda com os termos e condições descritos abaixo.</p>
 
@@ -654,10 +579,8 @@
         <p>Pedidos de reembolso devem ser realizados diretamente pela loja de aplicativos onde a compra foi efetuada, conforme as políticas da plataforma. O desenvolvedor não possui acesso ao sistema de cobrança e não pode processar estornos.</p>
 
         <h3>6. Limitações Técnicas</h3>
-        <p>O usuário reconhece que o GlpFlow opera exclusivamente com armazenamento local. Dessa forma:</p>
+        <p>Os registros do diário ficam no aparelho. Conforme os ajustes, o sistema pode incluí-los no backup do dispositivo. A recuperação após desinstalação ou troca de aparelho depende desse backup.</p>
         <ul>
-          <li>Não há backup em nuvem;</li>
-          <li>Não é possível recuperar dados após desinstalação ou troca de dispositivo;</li>
           <li>Cada dispositivo mantém dados independentes;</li>
           <li>O desenvolvedor não se responsabiliza por perda de dados causada por falhas do dispositivo, desinstalação, danos físicos ou eventos externos.</li>
         </ul>
@@ -679,38 +602,38 @@
     <!-- CONTACT -->
     <section id="contact" class="card" style="margin-top:14px;">
       <!-- EN -->
-      <div data-lang="en" class="active">
+      <div data-lang="en" class="active" lang="en-US">
         <h2>Contact</h2>
         <p>If you need support, reach us at:</p>
         <div class="mutedbox">
           <p style="margin:0;"><strong>Email:</strong> <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a></p>
         </div>
-        <p class="small">© 2025 i9techia.com.br — GlpFlow</p>
+        <p class="small">© 2026 i9techia.com.br — GlpFlow</p>
       </div>
 
       <!-- ES -->
-      <div data-lang="es">
+      <div data-lang="es" lang="es">
         <h2>Contacto</h2>
         <p>Si necesitas soporte, contáctanos en:</p>
         <div class="mutedbox">
           <p style="margin:0;"><strong>Email:</strong> <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a></p>
         </div>
-        <p class="small">© 2025 i9techia.com.br — GlpFlow</p>
+        <p class="small">© 2026 i9techia.com.br — GlpFlow</p>
       </div>
 
       <!-- PT -->
-      <div data-lang="pt">
+      <div data-lang="pt" lang="pt-BR">
         <h2>Contato</h2>
         <p>Se precisar de suporte, fale com a gente em:</p>
         <div class="mutedbox">
           <p style="margin:0;"><strong>E-mail:</strong> <a href="mailto:contato@i9techia.com.br">contato@i9techia.com.br</a></p>
         </div>
-        <p class="small">© 2025 i9techia.com.br — GlpFlow</p>
+        <p class="small">© 2026 i9techia.com.br — GlpFlow</p>
       </div>
     </section>
 
     <footer>
-      <p id="footerline">GlpFlow — Support page</p>
+      <p id="footerline">GlpFlow · Support</p>
     </footer>
   </div>
 
@@ -731,13 +654,21 @@
         pt: { subtitle: "Suporte • Política de Privacidade • Termos", footer: "GlpFlow — Página de suporte" },
       };
 
+      const navLabels = {
+        en: ["Support", "Privacy", "Terms", "Contact", "Navigation", "Language"],
+        es: ["Soporte", "Privacidad", "Términos", "Contacto", "Navegación", "Idioma"],
+        pt: ["Suporte", "Privacidade", "Termos", "Contato", "Navegação", "Idioma"]
+      };
       function setLang(lang){
+        const words = navLabels[lang];
+        document.querySelectorAll(".nav a[data-i18n]").forEach((link, index) => { link.textContent = words[index]; });
+        document.querySelectorAll(".topbar .nav").forEach((group, index) => { group.setAttribute("aria-label", words[4 + index]); });
         // blocks
         document.querySelectorAll("[data-lang]").forEach(el => el.classList.remove("active"));
         document.querySelectorAll('[data-lang="'+lang+'"]').forEach(el => el.classList.add("active"));
 
         // buttons
-        Object.keys(buttons).forEach(k => buttons[k].setAttribute("aria-pressed", k === lang ? "true" : "false"));
+        Object.keys(buttons).forEach(k => buttons[k].setAttribute("aria-current", k === lang ? "true" : "false"));
 
         // html lang attr
         document.documentElement.setAttribute("lang", lang === "pt" ? "pt-BR" : (lang === "es" ? "es" : "en"));
@@ -746,11 +677,12 @@
         subtitle.textContent = labels[lang].subtitle;
         footerline.textContent = labels[lang].footer;
 
+        document.title = "GlpFlow · " + words.slice(0,3).join(" · ");
         // persist
         try { localStorage.setItem("glpflow_lang", lang); } catch(e){}
       }
 
-      // initial language: stored > browser > EN
+      // A language in the link takes precedence over saved and browser preferences.
       const stored = (function(){ try { return localStorage.getItem("glpflow_lang"); } catch(e){ return null; } })();
       const nav = (navigator.language || "en").toLowerCase();
 
@@ -759,12 +691,27 @@
       else if (nav.startsWith("pt")) initial = "pt";
       else if (nav.startsWith("es")) initial = "es";
 
+      const requested = new URLSearchParams(window.location.search).get("lang");
+      if (["en", "pt", "es"].includes(requested)) initial = requested;
+      const pathLang = location.pathname.split("/")[1];
+      if (["en","es","pt"].includes(pathLang) && !requested) initial = pathLang;
       setLang(initial);
 
-      buttons.en.addEventListener("click", () => setLang("en"));
-      buttons.es.addEventListener("click", () => setLang("es"));
-      buttons.pt.addEventListener("click", () => setLang("pt"));
-    })();
-  </script>
+      function updateLanguageLinks() {
+        for (const [lang, link] of Object.entries(buttons)) {
+          const url = new URL(location.href);
+          url.searchParams.set("lang", lang);
+          link.href = url.href;
+        }
+      }
+      // Switching language changes the height of the sections above the deep link.
+      window.addEventListener("pageshow", () => {
+        const section = document.getElementById(location.hash.slice(1));
+        if (section) requestAnimationFrame(() => section.scrollIntoView());
+      });
+      updateLanguageLinks();
+      window.addEventListener("hashchange", updateLanguageLinks);
+
+    })();</script>
 </body>
 </html>
